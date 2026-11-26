@@ -1,0 +1,36 @@
+indent:
+  tokens:
+    use_clause:
+      keyword:
+        token_after_library_clause: current
+        token_if_no_matching_library_clause: current
+
+rule:
+  context_ref_001:
+    disable: true
+  generic_007:
+    case: upper
+  generic_map_002:
+    case: upper
+  function_019:
+    first_open_paren: remove_new_line
+    last_close_paren: add_new_line
+    interface_element: add_new_line
+  loop_statement_201:
+    disable: true
+  loop_statement_202:
+    disable: true
+  procedure_013:
+    first_open_paren: remove_new_line
+    last_close_paren: add_new_line
+    interface_element: add_new_line
+  procedure_200:
+    style: allow_comment
+  type_010:
+    disable: true
+  type_011:
+    disable: true
+  variable_007:
+    disable: true
+  unbounded_array_definition_100:
+    number_of_spaces: 1
