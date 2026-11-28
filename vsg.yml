@@ -18,6 +18,8 @@ rule:
     first_open_paren: remove_new_line
     last_close_paren: add_new_line
     interface_element: add_new_line
+  instantiation_034:
+    method: entity
   loop_statement_201:
     disable: true
   loop_statement_202:
