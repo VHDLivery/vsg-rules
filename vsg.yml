@@ -24,6 +24,8 @@ rule:
     disable: true
   loop_statement_202:
     disable: true
+  pragma_402:
+    style: require_blank_line
   procedure_013:
     first_open_paren: remove_new_line
     last_close_paren: add_new_line
