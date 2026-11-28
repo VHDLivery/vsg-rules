@@ -6,6 +6,8 @@ indent:
         token_if_no_matching_library_clause: current
 
 rule:
+  constant_016:
+    new_line_after_comma: ignore_positional
   context_ref_001:
     disable: true
   generic_007:
