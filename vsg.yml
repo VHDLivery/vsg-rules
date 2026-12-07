@@ -43,6 +43,9 @@ rule:
   process_036:
     disable: false
     prefixes: [p_]
+  signal_008:
+    disable: false
+    prefixes: [r_, s_]
   subtype_004:
     disable: false
     prefixes: [st_]

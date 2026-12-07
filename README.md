@@ -27,7 +27,8 @@ your project's source paths. Update the local rules checkout before running lint
 
 The shared rules enforce `t_` for types, `st_` for subtypes, `v_` for variables,
 `GC_` for generics, `C_` for constants, and `p_` for process labels.
-Generic and constant identifiers use uppercase.
+Signal declarations must use either `r_` or `s_`. Generic and constant
+identifiers use uppercase.
 
 ## License
 
