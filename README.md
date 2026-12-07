@@ -19,9 +19,17 @@ Pass the configuration and one or more VHDL files to VSG:
 vsg -c vsg-rules/vsg.yml -f path/to/design.vhd
 ```
 
-In CI, check out this repository alongside your project and use the same
-command with your project's source paths. Pin the configuration checkout
-to a commit SHA for reproducible lint results.
+Use the latest shared rules locally and in CI. In CI, check out the default
+branch of this repository alongside your project and use the same command with
+your project's source paths. Update the local rules checkout before running lint.
+
+## Naming prefixes
+
+The shared rules enforce `t_` for types, `st_` for subtypes, `v_` for variables,
+`GC_` for generics, `C_` for constants, and `p_` for process labels.
+Generic and constant identifiers use uppercase.
+Check the use of `r_` versus `s_` and the role-specific AXI-Stream suffixes during
+review.
 
 ## License
 
