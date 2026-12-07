@@ -6,12 +6,20 @@ indent:
         token_if_no_matching_library_clause: current
 
 rule:
+  constant_004:
+    case: upper
+  constant_015:
+    disable: false
+    prefixes: [C_]
   constant_016:
     new_line_after_comma: ignore_positional
   context_ref_001:
     disable: true
   generic_007:
     case: upper
+  generic_020:
+    disable: false
+    prefixes: [GC_]
   generic_map_002:
     case: upper
   function_019:
@@ -32,11 +40,23 @@ rule:
     interface_element: add_new_line
   procedure_200:
     style: allow_comment
+  process_036:
+    disable: false
+    prefixes: [p_]
+  subtype_004:
+    disable: false
+    prefixes: [st_]
   type_010:
     disable: true
   type_011:
     disable: true
-  variable_007:
-    disable: true
+  type_015:
+    disable: false
+    prefixes: [t_]
   unbounded_array_definition_100:
     number_of_spaces: 1
+  variable_007:
+    disable: true
+  variable_012:
+    disable: false
+    prefixes: [v_]
